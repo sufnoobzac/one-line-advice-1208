@@ -3,6 +3,6 @@ import path from "node:path";
 
 const ENTRY_LINE = "Treat today like a Tuesday, not a debut.";
 
-const dir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-fs.mkdirSync(dir, { recursive: true });
-fs.writeFileSync(path.join(dir, "entry.txt"), ENTRY_LINE, { encoding: "utf8" });
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+fs.mkdirSync(outputDir, { recursive: true });
+fs.writeFileSync(path.join(outputDir, "entry.txt"), ENTRY_LINE, { encoding: "utf8" });
